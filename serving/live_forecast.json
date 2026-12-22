@@ -1,3108 +1,3108 @@
 {
- "generated_at_utc": "2026-12-21T18:58:42+00:00",
- "issued_utc": "2026-12-21T17:30:00+00:00",
+ "generated_at_utc": "2026-12-22T01:26:54+00:00",
+ "issued_utc": "2026-12-21T23:30:00+00:00",
  "rows": [
   {
    "slug": "alipur_dpcc",
    "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
+   "valid_utc": "2026-12-21T23:30:00+00:00",
    "p10": null,
    "p50": null,
    "p90": null,
-   "measured": 404.0
+   "measured": 273.0
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 166.0,
-   "p50": 254.3,
-   "p90": 344.1,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 149.9,
+   "p50": 258.5,
+   "p90": 344.3,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 149.0,
-   "p50": 241.8,
-   "p90": 386.3,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 90.5,
+   "p50": 139.5,
+   "p90": 245.1,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 67.4,
-   "p50": 114.4,
-   "p90": 220.0,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 155.7,
+   "p50": 248.1,
+   "p90": 399.5,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 157.6,
-   "p50": 266.5,
-   "p90": 406.8,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 122.7,
+   "p50": 204.8,
+   "p90": 308.9,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 109.3,
-   "p50": 192.5,
-   "p90": 347.4,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 93.4,
+   "p50": 195.4,
+   "p90": 315.4,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 98.8,
-   "p50": 194.9,
-   "p90": 336.6,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 51.4,
+   "p50": 113.3,
+   "p90": 185.0,
    "measured": null
   },
   {
    "slug": "alipur_dpcc",
    "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 61.3,
-   "p50": 103.0,
-   "p90": 201.6,
-   "measured": null
-  },
-  {
-   "slug": "alipur_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 130.0,
-   "p50": 209.8,
-   "p90": 350.5,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 277.0
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 140.5,
-   "p50": 210.7,
-   "p90": 329.5,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 122.8,
-   "p50": 214.1,
-   "p90": 341.4,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 53.7,
-   "p50": 97.3,
-   "p90": 208.9,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 138.9,
-   "p50": 220.2,
-   "p90": 339.1,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 83.4,
-   "p50": 168.3,
-   "p90": 333.0,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 85.9,
-   "p50": 168.4,
-   "p90": 302.6,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 47.5,
-   "p50": 86.8,
-   "p90": 192.2,
-   "measured": null
-  },
-  {
-   "slug": "anand_vihar_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 100.5,
-   "p50": 180.1,
-   "p90": 296.0,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 365.0
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 190.9,
-   "p50": 300.1,
-   "p90": 408.3,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 158.8,
-   "p50": 259.6,
-   "p90": 378.2,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 88.6,
-   "p50": 131.5,
-   "p90": 252.6,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 175.7,
-   "p50": 286.1,
-   "p90": 408.6,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 130.4,
-   "p50": 227.7,
-   "p90": 356.2,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 105.3,
-   "p50": 208.4,
-   "p90": 331.8,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 71.7,
-   "p50": 119.7,
-   "p90": 220.3,
-   "measured": null
-  },
-  {
-   "slug": "ashok_vihar_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 143.7,
-   "p50": 225.9,
-   "p90": 362.0,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 296.1
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 110.4,
-   "p50": 171.8,
-   "p90": 281.7,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 107.5,
-   "p50": 178.9,
-   "p90": 305.4,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 51.2,
-   "p50": 100.0,
-   "p90": 212.8,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 118.7,
-   "p50": 207.3,
-   "p90": 309.0,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 78.9,
-   "p50": 152.2,
-   "p90": 255.0,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 68.6,
-   "p50": 142.2,
-   "p90": 259.5,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 53.7,
-   "p50": 93.2,
-   "p90": 198.1,
-   "measured": null
-  },
-  {
-   "slug": "aya_nagar_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 87.4,
-   "p50": 173.7,
-   "p90": 258.2,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 333.0
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 178.0,
-   "p50": 276.1,
-   "p90": 373.8,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 162.1,
-   "p50": 279.6,
-   "p90": 413.0,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 78.0,
-   "p50": 118.8,
-   "p90": 244.7,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 169.4,
-   "p50": 274.7,
-   "p90": 394.5,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 116.4,
-   "p50": 202.4,
-   "p90": 383.5,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 101.7,
-   "p50": 207.0,
-   "p90": 376.4,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 61.5,
-   "p50": 109.7,
-   "p90": 209.4,
-   "measured": null
-  },
-  {
-   "slug": "bawana_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 137.9,
-   "p50": 239.5,
-   "p90": 379.1,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 233.6
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 147.7,
-   "p50": 215.4,
-   "p90": 312.5,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 116.3,
-   "p50": 188.2,
-   "p90": 314.4,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 71.4,
-   "p50": 110.3,
-   "p90": 211.7,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 124.0,
-   "p50": 195.2,
-   "p90": 315.2,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 104.1,
-   "p50": 179.3,
-   "p90": 328.6,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 86.3,
-   "p50": 167.3,
-   "p90": 291.4,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 55.9,
-   "p50": 96.1,
-   "p90": 203.5,
-   "measured": null
-  },
-  {
-   "slug": "burari_crossing_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 108.3,
-   "p50": 172.5,
-   "p90": 268.1,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 263.2
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 138.3,
-   "p50": 205.8,
-   "p90": 277.1,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 131.2,
-   "p50": 206.6,
-   "p90": 320.5,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 71.9,
-   "p50": 115.6,
-   "p90": 231.3,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 126.7,
-   "p50": 202.1,
-   "p90": 310.5,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 100.7,
-   "p50": 176.8,
-   "p90": 295.0,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 94.8,
-   "p50": 178.2,
-   "p90": 293.2,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 62.8,
-   "p50": 98.9,
-   "p90": 212.0,
-   "measured": null
-  },
-  {
-   "slug": "crri_mathura_road_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 114.9,
-   "p50": 176.6,
-   "p90": 274.8,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 342.0
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 150.6,
-   "p50": 209.4,
-   "p90": 349.6,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 147.4,
-   "p50": 242.1,
-   "p90": 359.0,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 67.7,
-   "p50": 113.1,
-   "p90": 230.7,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 153.6,
-   "p50": 241.4,
-   "p90": 356.2,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 109.7,
-   "p50": 180.7,
-   "p90": 322.5,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 99.9,
-   "p50": 190.4,
-   "p90": 320.0,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 63.6,
-   "p50": 100.4,
-   "p90": 209.1,
-   "measured": null
-  },
-  {
-   "slug": "dr_karni_singh_shooting_range_dpcc",
-   "horizon_h": 48,
    "valid_utc": "2026-12-23T17:30:00+00:00",
    "p10": 117.5,
-   "p50": 203.4,
-   "p90": 293.7,
+   "p50": 203.9,
+   "p90": 320.9,
    "measured": null
   },
   {
-   "slug": "dtu_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 215.8
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 144.6,
-   "p50": 200.0,
-   "p90": 281.8,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 140.0,
-   "p50": 229.1,
-   "p90": 333.4,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 54.3,
-   "p50": 98.9,
-   "p90": 215.6,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 126.8,
-   "p50": 201.5,
-   "p90": 292.1,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 114.6,
-   "p50": 182.0,
-   "p90": 326.7,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 96.1,
-   "p50": 187.5,
-   "p90": 342.2,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 53.9,
-   "p50": 99.0,
-   "p90": 205.4,
-   "measured": null
-  },
-  {
-   "slug": "dtu_cpcb",
+   "slug": "alipur_dpcc",
    "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 101.8,
-   "p50": 160.7,
-   "p90": 264.3,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 117.9,
+   "p50": 168.1,
+   "p90": 284.2,
    "measured": null
   },
   {
-   "slug": "dwarka_sector_8_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
+   "valid_utc": "2026-12-21T23:30:00+00:00",
    "p10": null,
    "p50": null,
    "p90": null,
    "measured": 240.0
   },
   {
-   "slug": "dwarka_sector_8_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 159.3,
-   "p50": 209.6,
-   "p90": 278.0,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 12,
    "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 136.7,
-   "p50": 210.7,
-   "p90": 301.3,
+   "p10": 131.9,
+   "p50": 235.1,
+   "p90": 326.8,
    "measured": null
   },
   {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 62.5,
-   "p50": 115.4,
-   "p90": 225.8,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 138.4,
-   "p50": 212.9,
-   "p90": 313.4,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 107.5,
-   "p50": 190.3,
-   "p90": 314.4,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 95.7,
-   "p50": 189.4,
-   "p90": 302.8,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 60.8,
-   "p50": 101.7,
-   "p90": 209.6,
-   "measured": null
-  },
-  {
-   "slug": "dwarka_sector_8_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 122.2,
-   "p50": 203.4,
-   "p90": 300.4,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 151.9
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 96.2,
-   "p50": 144.2,
-   "p90": 204.1,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 74.5,
-   "p50": 118.0,
-   "p90": 204.6,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 18,
    "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 32.0,
-   "p50": 88.3,
-   "p90": 156.6,
+   "p10": 82.2,
+   "p50": 136.2,
+   "p90": 241.2,
    "measured": null
   },
   {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 83.9,
-   "p50": 145.9,
-   "p90": 208.8,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 64.0,
-   "p50": 124.2,
-   "p90": 220.1,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 60.8,
-   "p50": 113.2,
-   "p90": 205.5,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 41.8,
-   "p50": 68.0,
-   "p90": 156.3,
-   "measured": null
-  },
-  {
-   "slug": "igi_airport_t3_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 69.0,
-   "p50": 131.9,
-   "p90": 189.5,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 143.0
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 84.0,
-   "p50": 117.9,
-   "p90": 184.0,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 78.5,
-   "p50": 135.2,
-   "p90": 223.0,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 48.8,
-   "p50": 103.7,
-   "p90": 172.2,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 24,
    "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 76.4,
-   "p50": 110.5,
-   "p90": 176.3,
+   "p10": 134.1,
+   "p50": 205.5,
+   "p90": 365.5,
    "measured": null
   },
   {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 58.6,
-   "p50": 114.7,
-   "p90": 198.7,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 61.9,
-   "p50": 119.6,
-   "p90": 206.4,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 40.7,
-   "p50": 78.2,
-   "p90": 139.6,
-   "measured": null
-  },
-  {
-   "slug": "ihbas_dilshad_garden_cpcb",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 60.6,
-   "p50": 91.7,
-   "p90": 165.6,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 277.6
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 154.9,
-   "p50": 226.3,
-   "p90": 301.8,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 139.7,
-   "p50": 238.5,
-   "p90": 363.6,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 66.9,
-   "p50": 111.3,
-   "p90": 221.9,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 154.8,
-   "p50": 220.7,
-   "p90": 333.1,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 30,
    "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 107.8,
-   "p50": 195.4,
-   "p90": 310.8,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 98.3,
-   "p50": 191.5,
-   "p90": 333.9,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 57.0,
-   "p50": 99.5,
-   "p90": 209.0,
-   "measured": null
-  },
-  {
-   "slug": "ito_cpcb",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 121.5,
-   "p50": 193.0,
-   "p90": 287.3,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 147.4,
-   "p50": 241.0,
-   "p90": 408.3,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 144.7,
-   "p50": 249.2,
-   "p90": 424.1,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 96.9,
-   "p50": 136.8,
-   "p90": 267.0,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 108.4,
-   "p50": 208.3,
-   "p90": 375.5,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 130.8,
-   "p50": 217.0,
-   "p90": 336.6,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 106.7,
-   "p50": 210.0,
-   "p90": 362.9,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 70.4,
-   "p50": 131.5,
-   "p90": 233.1,
-   "measured": null
-  },
-  {
-   "slug": "jahangirpuri_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 111.3,
-   "p50": 189.0,
-   "p90": 326.2,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 299.0
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 168.0,
-   "p50": 219.4,
-   "p90": 308.9,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 145.2,
-   "p50": 223.6,
-   "p90": 312.8,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 63.3,
-   "p50": 115.5,
-   "p90": 242.4,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 154.5,
-   "p50": 251.2,
-   "p90": 337.4,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 118.0,
-   "p50": 210.4,
-   "p90": 294.5,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 92.3,
-   "p50": 191.3,
-   "p90": 303.1,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 60.4,
-   "p50": 105.0,
-   "p90": 216.6,
-   "measured": null
-  },
-  {
-   "slug": "jawaharlal_nehru_stadium_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 130.8,
-   "p50": 196.9,
-   "p90": 314.5,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 106.2
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 76.4,
-   "p50": 121.6,
-   "p90": 175.1,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 72.6,
-   "p50": 121.4,
-   "p90": 201.8,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 30.2,
-   "p50": 77.5,
-   "p90": 134.3,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 62.7,
-   "p50": 108.4,
-   "p90": 160.0,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 58.2,
-   "p50": 112.5,
-   "p90": 195.3,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 53.9,
-   "p50": 105.9,
-   "p90": 197.5,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 35.5,
-   "p50": 64.4,
-   "p90": 128.3,
-   "measured": null
-  },
-  {
-   "slug": "lodhi_road_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 56.3,
-   "p50": 73.3,
-   "p90": 151.6,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 254.0
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 151.4,
-   "p50": 216.8,
-   "p90": 287.9,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 146.4,
-   "p50": 228.4,
-   "p90": 345.8,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 62.4,
-   "p50": 107.7,
-   "p90": 223.3,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 138.5,
-   "p50": 216.2,
-   "p90": 302.4,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 103.4,
-   "p50": 191.1,
-   "p90": 296.7,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 95.3,
-   "p50": 186.6,
-   "p90": 313.9,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 57.4,
-   "p50": 99.6,
-   "p90": 209.1,
-   "measured": null
-  },
-  {
-   "slug": "major_dhyan_chand_national_stadium_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
    "p10": 115.7,
-   "p50": 179.2,
-   "p90": 259.6,
+   "p50": 190.5,
+   "p90": 321.7,
    "measured": null
   },
   {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 204.0
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 135.6,
-   "p50": 193.1,
-   "p90": 288.1,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 124.6,
-   "p50": 218.2,
-   "p90": 328.4,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 62.4,
-   "p50": 99.6,
-   "p90": 222.2,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 117.7,
-   "p50": 188.5,
-   "p90": 265.2,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 95.8,
-   "p50": 184.5,
-   "p90": 282.5,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 36,
    "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 83.0,
-   "p50": 183.5,
-   "p90": 311.1,
+   "p10": 84.6,
+   "p50": 174.7,
+   "p90": 305.5,
    "measured": null
   },
   {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 52.1,
-   "p50": 98.8,
-   "p90": 206.8,
-   "measured": null
-  },
-  {
-   "slug": "mandir_marg_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 104.8,
-   "p50": 164.7,
-   "p90": 235.1,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 356.0
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 200.8,
-   "p50": 307.3,
-   "p90": 386.7,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 167.0,
-   "p50": 281.7,
-   "p90": 406.1,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 102.6,
-   "p50": 140.3,
-   "p90": 262.5,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 179.4,
-   "p50": 286.6,
-   "p90": 420.0,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 125.9,
-   "p50": 227.6,
-   "p90": 364.6,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 110.5,
-   "p50": 209.7,
-   "p90": 354.0,
-   "measured": null
-  },
-  {
-   "slug": "mundka_dpcc",
-   "horizon_h": 42,
    "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 74.5,
-   "p50": 128.2,
-   "p90": 243.0,
+   "p10": 48.5,
+   "p50": 105.3,
+   "p90": 182.0,
    "measured": null
   },
   {
-   "slug": "mundka_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 145.7,
-   "p50": 245.5,
-   "p90": 387.6,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 208.0
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 123.6,
-   "p50": 182.1,
-   "p90": 255.6,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 113.8,
-   "p50": 190.0,
-   "p90": 299.8,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 68.7,
-   "p50": 112.9,
-   "p90": 222.0,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 113.3,
-   "p50": 176.8,
-   "p90": 253.8,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 79.5,
-   "p50": 149.2,
-   "p90": 276.0,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 81.6,
-   "p50": 147.5,
-   "p90": 267.6,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 54.7,
-   "p50": 93.8,
-   "p90": 210.2,
-   "measured": null
-  },
-  {
-   "slug": "najafgarh_dpcc",
-   "horizon_h": 48,
    "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 77.3,
-   "p50": 136.5,
-   "p90": 221.6,
+   "p10": 107.1,
+   "p50": 161.8,
+   "p90": 301.9,
    "measured": null
   },
   {
-   "slug": "narela_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 379.0
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 165.3,
-   "p50": 254.4,
-   "p90": 351.3,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 160.5,
-   "p50": 279.6,
-   "p90": 451.5,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 76.1,
-   "p50": 120.0,
-   "p90": 234.8,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 177.5,
-   "p50": 281.7,
-   "p90": 393.9,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 110.7,
-   "p50": 191.7,
-   "p90": 369.8,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 97.1,
-   "p50": 197.0,
-   "p90": 352.3,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 64.6,
-   "p50": 107.1,
-   "p90": 203.1,
-   "measured": null
-  },
-  {
-   "slug": "narela_dpcc",
+   "slug": "anand_vihar_dpcc",
    "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 136.5,
-   "p50": 222.7,
-   "p90": 385.4,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 453.0
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 184.8,
-   "p50": 268.2,
-   "p90": 393.3,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 167.8,
-   "p50": 286.6,
-   "p90": 431.3,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 99.2,
-   "p50": 129.0,
-   "p90": 271.6,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 183.2,
-   "p50": 315.1,
-   "p90": 491.7,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 136.4,
-   "p50": 231.3,
-   "p90": 334.3,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 117.8,
-   "p50": 228.1,
-   "p90": 360.1,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 70.3,
-   "p50": 129.9,
-   "p90": 246.1,
-   "measured": null
-  },
-  {
-   "slug": "nehru_nagar_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 148.4,
-   "p50": 245.2,
-   "p90": 372.6,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 270.2
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 161.7,
-   "p50": 231.9,
-   "p90": 318.1,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 134.3,
-   "p50": 221.1,
-   "p90": 325.3,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 65.5,
-   "p50": 114.7,
-   "p90": 227.5,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 139.0,
-   "p50": 210.5,
-   "p90": 337.3,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 106.4,
-   "p50": 188.6,
-   "p90": 312.6,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 93.7,
-   "p50": 185.6,
-   "p90": 306.5,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 57.3,
-   "p50": 99.5,
-   "p90": 209.0,
-   "measured": null
-  },
-  {
-   "slug": "north_campus_du_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 128.5,
-   "p50": 179.7,
-   "p90": 295.5,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 55.9,
-   "p50": 96.3,
-   "p90": 168.1,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 51.5,
-   "p50": 96.1,
-   "p90": 168.4,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 40.6,
-   "p50": 83.0,
-   "p90": 147.5,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 58.4,
-   "p50": 109.9,
-   "p90": 176.1,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 51.2,
-   "p50": 92.9,
-   "p90": 155.4,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 44.2,
-   "p50": 86.0,
-   "p90": 159.3,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 32.3,
-   "p50": 62.6,
-   "p90": 114.8,
-   "measured": null
-  },
-  {
-   "slug": "nsit_dwarka_cpcb",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 52.9,
-   "p50": 78.2,
-   "p90": 161.4,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 311.0
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 160.7,
-   "p50": 225.2,
-   "p90": 338.6,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 159.4,
-   "p50": 260.9,
-   "p90": 407.1,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 77.9,
-   "p50": 119.2,
-   "p90": 240.6,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 158.7,
-   "p50": 244.9,
-   "p90": 358.2,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 117.1,
-   "p50": 192.1,
-   "p90": 353.3,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 104.5,
-   "p50": 204.5,
-   "p90": 337.2,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 63.0,
-   "p50": 107.4,
-   "p90": 216.1,
-   "measured": null
-  },
-  {
-   "slug": "okhla_phase_2_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 134.4,
-   "p50": 195.0,
-   "p90": 315.2,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 350.0
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 164.4,
-   "p50": 248.3,
-   "p90": 344.3,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 152.5,
-   "p50": 249.7,
-   "p90": 381.3,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 73.0,
-   "p50": 123.9,
-   "p90": 243.4,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 163.4,
-   "p50": 249.6,
-   "p90": 367.0,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 108.2,
-   "p50": 203.2,
-   "p90": 345.5,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 101.4,
-   "p50": 197.3,
-   "p90": 327.0,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 66.5,
-   "p50": 110.2,
-   "p90": 216.2,
-   "measured": null
-  },
-  {
-   "slug": "patparganj_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 124.6,
-   "p50": 216.2,
-   "p90": 322.9,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 80.1,
-   "p50": 187.8,
-   "p90": 330.5,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 82.1,
-   "p50": 177.2,
-   "p90": 289.2,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 47.9,
-   "p50": 124.8,
-   "p90": 301.4,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 97.0,
-   "p50": 180.3,
-   "p90": 335.7,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 78.9,
-   "p50": 170.7,
-   "p90": 283.6,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 74.9,
-   "p50": 150.5,
-   "p90": 256.3,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 47.6,
-   "p50": 104.9,
-   "p90": 219.7,
-   "measured": null
-  },
-  {
-   "slug": "punjabi_bagh_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 83.7,
-   "p50": 172.1,
-   "p90": 277.6,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 194.0
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 150.3,
-   "p50": 200.7,
-   "p90": 276.4,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 127.7,
-   "p50": 220.6,
-   "p90": 310.0,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 64.1,
-   "p50": 109.6,
-   "p90": 221.6,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 126.9,
-   "p50": 189.4,
-   "p90": 259.0,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 104.3,
-   "p50": 183.3,
-   "p90": 286.9,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 91.3,
-   "p50": 190.3,
-   "p90": 291.5,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 54.2,
-   "p50": 100.8,
-   "p90": 211.1,
-   "measured": null
-  },
-  {
-   "slug": "pusa_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 112.8,
-   "p50": 164.5,
-   "p90": 241.0,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 192.4
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 113.2,
-   "p50": 169.5,
-   "p90": 240.8,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 98.0,
-   "p50": 174.9,
-   "p90": 277.9,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 56.4,
-   "p50": 93.3,
-   "p90": 200.1,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 101.5,
-   "p50": 168.6,
-   "p90": 272.7,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 67.9,
-   "p50": 143.2,
-   "p90": 269.6,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 73.2,
-   "p50": 139.1,
-   "p90": 256.1,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 50.2,
-   "p50": 79.3,
-   "p90": 179.3,
-   "measured": null
-  },
-  {
-   "slug": "pusa_imd",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 83.2,
-   "p50": 151.4,
-   "p90": 244.3,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 458.0
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 175.2,
-   "p50": 234.4,
-   "p90": 368.9,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 151.8,
-   "p50": 236.6,
-   "p90": 385.9,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 78.4,
-   "p50": 138.9,
-   "p90": 278.0,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 168.9,
-   "p50": 305.6,
-   "p90": 454.3,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 121.9,
-   "p50": 218.3,
-   "p90": 363.4,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 98.5,
-   "p50": 203.1,
-   "p90": 319.1,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 69.7,
-   "p50": 125.9,
-   "p90": 246.2,
-   "measured": null
-  },
-  {
-   "slug": "r_k_puram_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 136.3,
-   "p50": 227.0,
-   "p90": 379.9,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 301.0
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 190.7,
-   "p50": 291.3,
-   "p90": 395.6,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 164.3,
-   "p50": 268.7,
-   "p90": 387.2,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 81.4,
-   "p50": 126.3,
-   "p90": 247.0,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 165.4,
-   "p50": 263.5,
-   "p90": 393.1,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 130.5,
-   "p50": 225.6,
-   "p90": 378.5,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 106.2,
-   "p50": 209.7,
-   "p90": 373.5,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 68.2,
-   "p50": 114.8,
-   "p90": 218.2,
-   "measured": null
-  },
-  {
-   "slug": "rohini_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 143.7,
-   "p50": 219.1,
-   "p90": 355.0,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 76.9
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 82.0,
-   "p50": 82.0,
-   "p90": 162.0,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 66.7,
-   "p50": 111.9,
-   "p90": 170.3,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 29.5,
-   "p50": 75.7,
-   "p90": 115.2,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 78.2,
-   "p50": 110.1,
-   "p90": 190.6,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 62.0,
-   "p50": 106.9,
-   "p90": 174.6,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 56.8,
-   "p50": 99.6,
-   "p90": 176.3,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 31.7,
-   "p50": 48.2,
-   "p90": 120.7,
-   "measured": null
-  },
-  {
-   "slug": "shadipur_cpcb",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 60.9,
-   "p50": 97.1,
-   "p90": 172.4,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 333.8
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 173.2,
-   "p50": 244.6,
-   "p90": 323.6,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 150.0,
-   "p50": 233.2,
-   "p90": 324.1,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 59.8,
-   "p50": 120.7,
-   "p90": 232.3,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 157.2,
-   "p50": 257.7,
-   "p90": 348.8,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 112.1,
-   "p50": 207.0,
-   "p90": 312.8,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 94.7,
-   "p50": 197.5,
-   "p90": 314.1,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 62.0,
-   "p50": 102.7,
-   "p90": 214.2,
-   "measured": null
-  },
-  {
-   "slug": "sirifort_cpcb",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 129.0,
-   "p50": 219.7,
-   "p90": 300.7,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 368.0
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 194.7,
-   "p50": 302.8,
-   "p90": 409.2,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 165.4,
-   "p50": 287.6,
-   "p90": 444.4,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 113.9,
-   "p50": 166.1,
-   "p90": 280.3,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 175.2,
-   "p50": 279.7,
-   "p90": 382.6,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 124.7,
-   "p50": 216.6,
-   "p90": 362.6,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 104.5,
-   "p50": 203.3,
-   "p90": 327.6,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 81.5,
-   "p50": 145.3,
-   "p90": 263.3,
-   "measured": null
-  },
-  {
-   "slug": "sonia_vihar_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 137.2,
-   "p50": 221.2,
-   "p90": 350.2,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 222.0
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 130.6,
-   "p50": 196.4,
-   "p90": 246.7,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 112.7,
-   "p50": 188.4,
-   "p90": 284.5,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 60.3,
-   "p50": 111.3,
-   "p90": 219.3,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 108.2,
-   "p50": 182.8,
-   "p90": 257.3,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 94.9,
-   "p50": 166.8,
-   "p90": 258.2,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 85.3,
-   "p50": 158.8,
-   "p90": 270.7,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 59.2,
-   "p50": 97.0,
-   "p90": 210.6,
-   "measured": null
-  },
-  {
-   "slug": "sri_aurobindo_marg_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 94.4,
-   "p50": 155.5,
-   "p90": 242.1,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 355.5
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 167.5,
-   "p50": 259.8,
-   "p90": 359.8,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 165.9,
-   "p50": 277.8,
-   "p90": 408.9,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 97.7,
-   "p50": 141.0,
-   "p90": 284.1,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 178.5,
-   "p50": 288.5,
-   "p90": 419.5,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 122.8,
-   "p50": 220.5,
-   "p90": 354.8,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 110.1,
-   "p50": 205.6,
-   "p90": 349.8,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 77.3,
-   "p50": 133.6,
-   "p90": 246.9,
-   "measured": null
-  },
-  {
-   "slug": "vivek_vihar_dpcc",
-   "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 141.0,
-   "p50": 230.9,
-   "p90": 374.0,
-   "measured": null
-  },
-  {
-   "slug": "wazirpur_dpcc",
-   "horizon_h": 0,
-   "valid_utc": "2026-12-21T17:30:00+00:00",
-   "p10": null,
-   "p50": null,
-   "p90": null,
-   "measured": 378.0
-  },
-  {
-   "slug": "wazirpur_dpcc",
-   "horizon_h": 6,
-   "valid_utc": "2026-12-21T23:30:00+00:00",
-   "p10": 200.3,
-   "p50": 321.5,
-   "p90": 439.3,
-   "measured": null
-  },
-  {
-   "slug": "wazirpur_dpcc",
-   "horizon_h": 12,
-   "valid_utc": "2026-12-22T05:30:00+00:00",
-   "p10": 165.3,
-   "p50": 282.4,
-   "p90": 418.2,
-   "measured": null
-  },
-  {
-   "slug": "wazirpur_dpcc",
-   "horizon_h": 18,
-   "valid_utc": "2026-12-22T11:30:00+00:00",
-   "p10": 109.5,
-   "p50": 153.8,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 99.1,
+   "p50": 153.5,
    "p90": 283.9,
    "measured": null
   },
   {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 223.0
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 158.6,
+   "p50": 259.8,
+   "p90": 365.7,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 99.8,
+   "p50": 144.6,
+   "p90": 243.3,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 180.2,
+   "p50": 289.9,
+   "p90": 411.2,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 124.6,
+   "p50": 196.3,
+   "p90": 303.4,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 119.4,
+   "p50": 213.0,
+   "p90": 332.5,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 75.7,
+   "p50": 134.0,
+   "p90": 220.2,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 135.9,
+   "p50": 219.0,
+   "p90": 332.7,
+   "measured": null
+  },
+  {
+   "slug": "ashok_vihar_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 132.8,
+   "p50": 167.4,
+   "p90": 276.4,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 217.0
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 120.9,
+   "p50": 201.4,
+   "p90": 269.8,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 67.6,
+   "p50": 105.4,
+   "p90": 223.6,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 111.5,
+   "p50": 185.8,
+   "p90": 308.1,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 88.9,
+   "p50": 167.9,
+   "p90": 253.8,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 53.1,
+   "p50": 157.1,
+   "p90": 257.1,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 43.7,
+   "p50": 102.7,
+   "p90": 178.8,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 78.6,
+   "p50": 141.5,
+   "p90": 274.6,
+   "measured": null
+  },
+  {
+   "slug": "aya_nagar_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 78.0,
+   "p50": 127.6,
+   "p90": 236.7,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 360.0
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 167.9,
+   "p50": 296.4,
+   "p90": 417.7,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 91.5,
+   "p50": 143.2,
+   "p90": 240.6,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 194.2,
+   "p50": 303.7,
+   "p90": 439.9,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 155.9,
+   "p50": 271.2,
+   "p90": 395.6,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 117.9,
+   "p50": 219.7,
+   "p90": 373.6,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 56.3,
+   "p50": 130.2,
+   "p90": 192.9,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 142.8,
+   "p50": 247.1,
+   "p90": 362.2,
+   "measured": null
+  },
+  {
+   "slug": "bawana_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 142.2,
+   "p50": 229.3,
+   "p90": 382.5,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 190.7
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 119.7,
+   "p50": 197.5,
+   "p90": 296.2,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 78.9,
+   "p50": 127.6,
+   "p90": 231.5,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 119.4,
+   "p50": 196.3,
+   "p90": 316.6,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 102.7,
+   "p50": 162.3,
+   "p90": 264.7,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 78.2,
+   "p50": 169.4,
+   "p90": 281.4,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 54.9,
+   "p50": 113.0,
+   "p90": 189.4,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 106.8,
+   "p50": 146.7,
+   "p90": 281.2,
+   "measured": null
+  },
+  {
+   "slug": "burari_crossing_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 105.9,
+   "p50": 142.1,
+   "p90": 249.2,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 175.7
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 123.2,
+   "p50": 184.6,
+   "p90": 268.8,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 93.5,
+   "p50": 155.1,
+   "p90": 228.6,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 123.5,
+   "p50": 193.2,
+   "p90": 309.0,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 98.8,
+   "p50": 161.0,
+   "p90": 242.0,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 77.4,
+   "p50": 161.2,
+   "p90": 269.1,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 56.3,
+   "p50": 129.5,
+   "p90": 193.7,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 106.2,
+   "p50": 154.3,
+   "p90": 280.2,
+   "measured": null
+  },
+  {
+   "slug": "crri_mathura_road_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 101.4,
+   "p50": 136.4,
+   "p90": 224.8,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 230.0
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 152.0,
+   "p50": 240.9,
+   "p90": 341.1,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 91.9,
+   "p50": 144.5,
+   "p90": 242.9,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 149.2,
+   "p50": 228.9,
+   "p90": 374.6,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 112.2,
+   "p50": 194.2,
+   "p90": 302.9,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 95.1,
+   "p50": 179.9,
+   "p90": 305.8,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 50.5,
+   "p50": 111.2,
+   "p90": 188.0,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 117.9,
+   "p50": 192.3,
+   "p90": 322.4,
+   "measured": null
+  },
+  {
+   "slug": "dr_karni_singh_shooting_range_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 125.0,
+   "p50": 165.9,
+   "p90": 283.0,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 129.0
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 114.7,
+   "p50": 183.7,
+   "p90": 288.6,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 71.5,
+   "p50": 119.3,
+   "p90": 231.8,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 130.9,
+   "p50": 189.8,
+   "p90": 286.8,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 87.0,
+   "p50": 158.3,
+   "p90": 236.6,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 84.0,
+   "p50": 170.1,
+   "p90": 298.5,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 47.9,
+   "p50": 103.7,
+   "p90": 183.1,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 112.3,
+   "p50": 179.4,
+   "p90": 281.4,
+   "measured": null
+  },
+  {
+   "slug": "dtu_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 98.5,
+   "p50": 137.9,
+   "p90": 224.6,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 288.0
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 158.8,
+   "p50": 234.9,
+   "p90": 308.5,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 94.1,
+   "p50": 136.9,
+   "p90": 255.4,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 132.7,
+   "p50": 216.5,
+   "p90": 311.1,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 126.0,
+   "p50": 221.9,
+   "p90": 323.5,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 88.5,
+   "p50": 189.7,
+   "p90": 308.1,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 58.1,
+   "p50": 119.3,
+   "p90": 197.7,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 113.1,
+   "p50": 180.9,
+   "p90": 278.7,
+   "measured": null
+  },
+  {
+   "slug": "dwarka_sector_8_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 125.7,
+   "p50": 186.5,
+   "p90": 289.9,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 134.2
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 81.7,
+   "p50": 147.5,
+   "p90": 198.5,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 50.1,
+   "p50": 103.7,
+   "p90": 145.8,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 84.6,
+   "p50": 146.5,
+   "p90": 212.9,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 71.9,
+   "p50": 137.2,
+   "p90": 203.9,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 57.6,
+   "p50": 122.2,
+   "p90": 195.0,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 39.7,
+   "p50": 80.8,
+   "p90": 117.6,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 71.0,
+   "p50": 110.5,
+   "p90": 203.3,
+   "measured": null
+  },
+  {
+   "slug": "igi_airport_t3_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 66.4,
+   "p50": 113.5,
+   "p90": 198.8,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 155.8
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 93.8,
+   "p50": 147.5,
+   "p90": 210.5,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 68.1,
+   "p50": 122.7,
+   "p90": 177.3,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 82.0,
+   "p50": 129.9,
+   "p90": 201.9,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 60.4,
+   "p50": 114.0,
+   "p90": 188.2,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 58.8,
+   "p50": 111.5,
+   "p90": 198.1,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 46.3,
+   "p50": 97.8,
+   "p90": 151.9,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 62.7,
+   "p50": 93.1,
+   "p90": 184.3,
+   "measured": null
+  },
+  {
+   "slug": "ihbas_dilshad_garden_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 51.2,
+   "p50": 90.8,
+   "p90": 175.7,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 122.2,
+   "p50": 221.5,
+   "p90": 374.8,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 85.6,
+   "p50": 151.2,
+   "p90": 240.9,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 92.0,
+   "p50": 198.1,
+   "p90": 322.3,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 88.8,
+   "p50": 176.6,
+   "p90": 280.4,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 94.7,
+   "p50": 173.9,
+   "p90": 303.3,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 47.3,
+   "p50": 111.4,
+   "p90": 183.0,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 113.2,
+   "p50": 178.9,
+   "p90": 294.3,
+   "measured": null
+  },
+  {
+   "slug": "ito_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 77.3,
+   "p50": 164.0,
+   "p90": 294.6,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 132.7,
+   "p50": 253.5,
+   "p90": 403.8,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 94.5,
+   "p50": 150.4,
+   "p90": 263.7,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 86.5,
+   "p50": 184.3,
+   "p90": 358.8,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 87.0,
+   "p50": 176.2,
+   "p90": 337.6,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 115.3,
+   "p50": 207.3,
+   "p90": 335.7,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 76.4,
+   "p50": 145.5,
+   "p90": 224.5,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 105.6,
+   "p50": 154.1,
+   "p90": 304.3,
+   "measured": null
+  },
+  {
+   "slug": "jahangirpuri_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 104.2,
+   "p50": 180.1,
+   "p90": 294.6,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 266.0
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 161.1,
+   "p50": 223.5,
+   "p90": 320.1,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 101.3,
+   "p50": 147.3,
+   "p90": 254.1,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 162.5,
+   "p50": 250.1,
+   "p90": 356.9,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 129.3,
+   "p50": 217.7,
+   "p90": 306.6,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 105.7,
+   "p50": 198.3,
+   "p90": 287.8,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 50.0,
+   "p50": 130.7,
+   "p90": 206.7,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 121.4,
+   "p50": 193.4,
+   "p90": 281.2,
+   "measured": null
+  },
+  {
+   "slug": "jawaharlal_nehru_stadium_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 116.0,
+   "p50": 175.2,
+   "p90": 297.2,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 121.1
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 81.9,
+   "p50": 132.3,
+   "p90": 176.2,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 52.7,
+   "p50": 96.9,
+   "p90": 137.1,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 67.8,
+   "p50": 108.1,
+   "p90": 170.8,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 60.7,
+   "p50": 113.6,
+   "p90": 168.4,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 52.1,
+   "p50": 102.1,
+   "p90": 168.0,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 38.9,
+   "p50": 74.7,
+   "p90": 107.3,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 56.1,
+   "p50": 80.5,
+   "p90": 155.3,
+   "measured": null
+  },
+  {
+   "slug": "lodhi_road_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 52.3,
+   "p50": 69.3,
+   "p90": 161.5,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 250.0
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 158.6,
+   "p50": 249.8,
+   "p90": 337.8,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 93.1,
+   "p50": 143.5,
+   "p90": 248.5,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 143.9,
+   "p50": 214.6,
+   "p90": 328.7,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 126.8,
+   "p50": 208.1,
+   "p90": 311.5,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 95.1,
+   "p50": 186.1,
+   "p90": 306.7,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 47.7,
+   "p50": 111.7,
+   "p90": 182.0,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 121.5,
+   "p50": 175.1,
+   "p90": 275.2,
+   "measured": null
+  },
+  {
+   "slug": "major_dhyan_chand_national_stadium_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 119.4,
+   "p50": 171.2,
+   "p90": 286.9,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 197.0
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 125.4,
+   "p50": 202.2,
+   "p90": 291.0,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 69.8,
+   "p50": 120.5,
+   "p90": 226.3,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 116.6,
+   "p50": 187.1,
+   "p90": 280.0,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 97.8,
+   "p50": 170.7,
+   "p90": 261.4,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 81.1,
+   "p50": 177.8,
+   "p90": 279.0,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 51.4,
+   "p50": 110.6,
+   "p90": 184.1,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 102.0,
+   "p50": 153.8,
+   "p90": 266.0,
+   "measured": null
+  },
+  {
+   "slug": "mandir_marg_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 89.9,
+   "p50": 136.5,
+   "p90": 233.8,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 288.0
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 167.4,
+   "p50": 258.7,
+   "p90": 386.4,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 112.1,
+   "p50": 156.6,
+   "p90": 264.8,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 171.2,
+   "p50": 274.5,
+   "p90": 367.8,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 143.5,
+   "p50": 248.4,
+   "p90": 361.6,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 94.4,
+   "p50": 208.3,
+   "p90": 337.1,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 69.6,
+   "p50": 142.6,
+   "p90": 229.7,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 133.4,
+   "p50": 236.4,
+   "p90": 344.0,
+   "measured": null
+  },
+  {
+   "slug": "mundka_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 142.5,
+   "p50": 228.0,
+   "p90": 357.5,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 196.0
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 123.8,
+   "p50": 201.7,
+   "p90": 276.3,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 88.0,
+   "p50": 144.0,
+   "p90": 225.6,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 106.5,
+   "p50": 179.7,
+   "p90": 271.8,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 101.6,
+   "p50": 167.3,
+   "p90": 252.4,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 73.8,
+   "p50": 155.7,
+   "p90": 274.5,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 59.5,
+   "p50": 121.3,
+   "p90": 189.6,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 91.4,
+   "p50": 137.4,
+   "p90": 259.0,
+   "measured": null
+  },
+  {
+   "slug": "najafgarh_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 86.7,
+   "p50": 132.7,
+   "p90": 230.6,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 331.0
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 172.0,
+   "p50": 280.7,
+   "p90": 394.6,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 89.4,
+   "p50": 148.4,
+   "p90": 237.5,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 187.7,
+   "p50": 297.0,
+   "p90": 426.7,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 125.1,
+   "p50": 254.1,
+   "p90": 347.2,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 93.7,
+   "p50": 185.8,
+   "p90": 345.6,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 53.8,
+   "p50": 124.6,
+   "p90": 193.1,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 133.2,
+   "p50": 229.9,
+   "p90": 343.8,
+   "measured": null
+  },
+  {
+   "slug": "narela_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 136.0,
+   "p50": 199.1,
+   "p90": 347.5,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 234.0
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 172.6,
+   "p50": 265.9,
+   "p90": 383.6,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 106.5,
+   "p50": 167.1,
+   "p90": 259.5,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 182.7,
+   "p50": 301.8,
+   "p90": 465.2,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 124.0,
+   "p50": 211.2,
+   "p90": 329.8,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 123.8,
+   "p50": 211.9,
+   "p90": 313.8,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 62.2,
+   "p50": 145.1,
+   "p90": 241.0,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 137.9,
+   "p50": 235.9,
+   "p90": 384.9,
+   "measured": null
+  },
+  {
+   "slug": "nehru_nagar_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 135.2,
+   "p50": 186.8,
+   "p90": 305.6,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 200.9
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 129.9,
+   "p50": 210.0,
+   "p90": 311.1,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 76.8,
+   "p50": 130.1,
+   "p90": 227.1,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 141.5,
+   "p50": 213.3,
+   "p90": 346.7,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 103.2,
+   "p50": 170.7,
+   "p90": 265.6,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 92.9,
+   "p50": 170.0,
+   "p90": 288.2,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 54.7,
+   "p50": 110.2,
+   "p90": 184.7,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 117.6,
+   "p50": 170.4,
+   "p90": 282.3,
+   "measured": null
+  },
+  {
+   "slug": "north_campus_du_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 103.1,
+   "p50": 134.5,
+   "p90": 247.8,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 80.1
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 63.3,
+   "p50": 96.6,
+   "p90": 154.8,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 40.7,
+   "p50": 86.8,
+   "p90": 129.7,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 45.4,
+   "p50": 80.9,
+   "p90": 122.6,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 53.2,
+   "p50": 86.6,
+   "p90": 135.0,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 40.9,
+   "p50": 85.9,
+   "p90": 142.8,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 32.7,
+   "p50": 67.7,
+   "p90": 99.6,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 52.7,
+   "p50": 75.0,
+   "p90": 131.8,
+   "measured": null
+  },
+  {
+   "slug": "nsit_dwarka_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 37.7,
+   "p50": 63.2,
+   "p90": 136.3,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 259.0
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 164.3,
+   "p50": 260.1,
+   "p90": 369.7,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 102.0,
+   "p50": 154.1,
+   "p90": 256.5,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 167.9,
+   "p50": 271.5,
+   "p90": 394.7,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 119.5,
+   "p50": 215.4,
+   "p90": 322.3,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 100.1,
+   "p50": 196.2,
+   "p90": 318.9,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 54.7,
+   "p50": 125.7,
+   "p90": 205.9,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 127.9,
+   "p50": 211.2,
+   "p90": 334.7,
+   "measured": null
+  },
+  {
+   "slug": "okhla_phase_2_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 125.4,
+   "p50": 179.6,
+   "p90": 296.3,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 219.0
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 152.9,
+   "p50": 255.4,
+   "p90": 356.5,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 100.9,
+   "p50": 162.8,
+   "p90": 242.4,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 160.8,
+   "p50": 246.4,
+   "p90": 395.7,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 116.6,
+   "p50": 193.2,
+   "p90": 292.7,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 95.1,
+   "p50": 184.8,
+   "p90": 314.5,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 58.8,
+   "p50": 128.1,
+   "p90": 204.9,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 121.8,
+   "p50": 191.5,
+   "p90": 337.8,
+   "measured": null
+  },
+  {
+   "slug": "patparganj_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 120.2,
+   "p50": 162.8,
+   "p90": 278.9,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 84.0,
+   "p50": 200.7,
+   "p90": 350.2,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 80.8,
+   "p50": 156.3,
+   "p90": 269.2,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 73.4,
+   "p50": 160.6,
+   "p90": 292.1,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 69.3,
+   "p50": 176.5,
+   "p90": 316.4,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 71.4,
+   "p50": 137.0,
+   "p90": 254.8,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 43.2,
+   "p50": 117.6,
+   "p90": 214.3,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 74.7,
+   "p50": 131.7,
+   "p90": 243.0,
+   "measured": null
+  },
+  {
+   "slug": "punjabi_bagh_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 66.4,
+   "p50": 156.9,
+   "p90": 269.3,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 228.0
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 142.4,
+   "p50": 232.7,
+   "p90": 310.6,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 85.4,
+   "p50": 132.2,
+   "p90": 236.3,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 125.0,
+   "p50": 189.8,
+   "p90": 291.0,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 114.9,
+   "p50": 195.5,
+   "p90": 280.9,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 87.0,
+   "p50": 183.2,
+   "p90": 296.5,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 57.4,
+   "p50": 112.6,
+   "p90": 183.2,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 106.4,
+   "p50": 152.7,
+   "p90": 255.6,
+   "measured": null
+  },
+  {
+   "slug": "pusa_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 108.0,
+   "p50": 157.1,
+   "p90": 259.7,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 178.4
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 106.1,
+   "p50": 171.0,
+   "p90": 243.4,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 65.3,
+   "p50": 116.9,
+   "p90": 223.2,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 102.3,
+   "p50": 162.2,
+   "p90": 262.3,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 83.7,
+   "p50": 156.2,
+   "p90": 238.2,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 65.8,
+   "p50": 145.4,
+   "p90": 253.8,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 46.1,
+   "p50": 98.4,
+   "p90": 159.8,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 80.7,
+   "p50": 119.6,
+   "p90": 226.6,
+   "measured": null
+  },
+  {
+   "slug": "pusa_imd",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 68.0,
+   "p50": 117.4,
+   "p90": 209.4,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 226.0
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 153.3,
+   "p50": 233.1,
+   "p90": 333.8,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 108.4,
+   "p50": 158.0,
+   "p90": 253.2,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 177.2,
+   "p50": 304.6,
+   "p90": 459.6,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 115.3,
+   "p50": 205.8,
+   "p90": 306.4,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 115.5,
+   "p50": 200.6,
+   "p90": 292.2,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 68.7,
+   "p50": 156.0,
+   "p90": 235.4,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 127.6,
+   "p50": 218.9,
+   "p90": 327.3,
+   "measured": null
+  },
+  {
+   "slug": "r_k_puram_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 118.5,
+   "p50": 192.0,
+   "p90": 290.2,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 232.0
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 163.2,
+   "p50": 250.6,
+   "p90": 374.3,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 95.8,
+   "p50": 142.0,
+   "p90": 240.7,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 166.2,
+   "p50": 256.0,
+   "p90": 358.0,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 128.3,
+   "p50": 205.0,
+   "p90": 320.0,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 115.5,
+   "p50": 214.4,
+   "p90": 334.9,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 69.9,
+   "p50": 128.5,
+   "p90": 214.8,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 135.9,
+   "p50": 213.4,
+   "p90": 323.2,
+   "measured": null
+  },
+  {
+   "slug": "rohini_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 132.8,
+   "p50": 194.6,
+   "p90": 308.0,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 65.0
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 69.4,
+   "p50": 84.8,
+   "p90": 137.1,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 44.2,
+   "p50": 75.4,
+   "p90": 115.1,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 57.6,
+   "p50": 88.3,
+   "p90": 156.8,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 52.7,
+   "p50": 82.1,
+   "p90": 159.1,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 57.1,
+   "p50": 93.0,
+   "p90": 162.7,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 35.2,
+   "p50": 52.1,
+   "p90": 103.8,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 51.9,
+   "p50": 89.5,
+   "p90": 143.8,
+   "measured": null
+  },
+  {
+   "slug": "shadipur_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 42.3,
+   "p50": 68.7,
+   "p90": 156.2,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 285.0
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 161.7,
+   "p50": 253.8,
+   "p90": 328.1,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 104.5,
+   "p50": 152.6,
+   "p90": 263.8,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 166.6,
+   "p50": 274.3,
+   "p90": 376.2,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 123.0,
+   "p50": 230.9,
+   "p90": 320.4,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 99.7,
+   "p50": 193.4,
+   "p90": 300.1,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 55.3,
+   "p50": 124.8,
+   "p90": 203.1,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 118.9,
+   "p50": 201.6,
+   "p90": 308.5,
+   "measured": null
+  },
+  {
+   "slug": "sirifort_cpcb",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 124.8,
+   "p50": 186.6,
+   "p90": 296.3,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 307.0
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 166.5,
+   "p50": 285.2,
+   "p90": 413.7,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 121.9,
+   "p50": 192.2,
+   "p90": 302.3,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 180.2,
+   "p50": 295.5,
+   "p90": 422.7,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 129.2,
+   "p50": 242.0,
+   "p90": 351.8,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 117.8,
+   "p50": 218.6,
+   "p90": 329.6,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 71.7,
+   "p50": 161.1,
+   "p90": 257.2,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 134.2,
+   "p50": 233.4,
+   "p90": 322.2,
+   "measured": null
+  },
+  {
+   "slug": "sonia_vihar_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 139.3,
+   "p50": 210.4,
+   "p90": 328.5,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 239.0
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 131.2,
+   "p50": 213.0,
+   "p90": 299.9,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 86.6,
+   "p50": 130.5,
+   "p90": 236.6,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 119.0,
+   "p50": 187.3,
+   "p90": 299.5,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 107.1,
+   "p50": 176.1,
+   "p90": 272.5,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 78.1,
+   "p50": 165.9,
+   "p90": 272.0,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 52.7,
+   "p50": 111.6,
+   "p90": 193.8,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 96.4,
+   "p50": 153.0,
+   "p90": 258.1,
+   "measured": null
+  },
+  {
+   "slug": "sri_aurobindo_marg_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 87.0,
+   "p50": 150.2,
+   "p90": 256.9,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 125.5,
+   "p50": 247.8,
+   "p90": 385.9,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 108.3,
+   "p50": 180.3,
+   "p90": 268.0,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 111.6,
+   "p50": 217.5,
+   "p90": 402.6,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 24,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 92.0,
+   "p50": 201.0,
+   "p90": 335.8,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 30,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 108.9,
+   "p50": 190.2,
+   "p90": 311.3,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 36,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 69.7,
+   "p50": 151.1,
+   "p90": 231.0,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 42,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 126.7,
+   "p50": 198.0,
+   "p90": 353.3,
+   "measured": null
+  },
+  {
+   "slug": "vivek_vihar_dpcc",
+   "horizon_h": 48,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 101.4,
+   "p50": 173.4,
+   "p90": 315.1,
+   "measured": null
+  },
+  {
+   "slug": "wazirpur_dpcc",
+   "horizon_h": 0,
+   "valid_utc": "2026-12-21T23:30:00+00:00",
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "measured": 232.0
+  },
+  {
+   "slug": "wazirpur_dpcc",
+   "horizon_h": 6,
+   "valid_utc": "2026-12-22T05:30:00+00:00",
+   "p10": 169.0,
+   "p50": 275.5,
+   "p90": 389.4,
+   "measured": null
+  },
+  {
+   "slug": "wazirpur_dpcc",
+   "horizon_h": 12,
+   "valid_utc": "2026-12-22T11:30:00+00:00",
+   "p10": 115.7,
+   "p50": 165.4,
+   "p90": 252.0,
+   "measured": null
+  },
+  {
+   "slug": "wazirpur_dpcc",
+   "horizon_h": 18,
+   "valid_utc": "2026-12-22T17:30:00+00:00",
+   "p10": 174.8,
+   "p50": 280.3,
+   "p90": 419.4,
+   "measured": null
+  },
+  {
    "slug": "wazirpur_dpcc",
    "horizon_h": 24,
-   "valid_utc": "2026-12-22T17:30:00+00:00",
-   "p10": 179.2,
-   "p50": 288.5,
-   "p90": 428.5,
+   "valid_utc": "2026-12-22T23:30:00+00:00",
+   "p10": 125.6,
+   "p50": 202.2,
+   "p90": 320.3,
    "measured": null
   },
   {
    "slug": "wazirpur_dpcc",
    "horizon_h": 30,
-   "valid_utc": "2026-12-22T23:30:00+00:00",
-   "p10": 133.0,
-   "p50": 239.0,
-   "p90": 372.0,
+   "valid_utc": "2026-12-23T05:30:00+00:00",
+   "p10": 122.4,
+   "p50": 218.4,
+   "p90": 337.9,
    "measured": null
   },
   {
    "slug": "wazirpur_dpcc",
    "horizon_h": 36,
-   "valid_utc": "2026-12-23T05:30:00+00:00",
-   "p10": 109.5,
-   "p50": 212.0,
-   "p90": 375.9,
+   "valid_utc": "2026-12-23T11:30:00+00:00",
+   "p10": 84.7,
+   "p50": 154.9,
+   "p90": 256.1,
    "measured": null
   },
   {
    "slug": "wazirpur_dpcc",
    "horizon_h": 42,
-   "valid_utc": "2026-12-23T11:30:00+00:00",
-   "p10": 80.7,
-   "p50": 143.2,
-   "p90": 258.9,
+   "valid_utc": "2026-12-23T17:30:00+00:00",
+   "p10": 135.9,
+   "p50": 232.2,
+   "p90": 339.2,
    "measured": null
   },
   {
    "slug": "wazirpur_dpcc",
    "horizon_h": 48,
-   "valid_utc": "2026-12-23T17:30:00+00:00",
-   "p10": 143.7,
-   "p50": 231.8,
-   "p90": 387.9,
+   "valid_utc": "2026-12-23T23:30:00+00:00",
+   "p10": 133.3,
+   "p50": 172.1,
+   "p90": 291.6,
    "measured": null
   }
  ],
- "stations_reporting": 34,
+ "stations_reporting": 33,
  "stations": 37,
  "training_window": {
   "first_target_utc": "2023-01-01T01:30:00+00:00",
   "last_target_utc": "2026-11-16T18:30:00+00:00"
  },
- "city_median_now": 286.8,
+ "city_median_now": 228.0,
  "heavy_smog_now": true,
  "station_status": [
   {
    "slug": "alipur_dpcc",
    "status": "reporting",
-   "last_value": 404.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 273.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "anand_vihar_dpcc",
    "status": "reporting",
-   "last_value": 277.0,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "last_value": 240.0,
+   "last_value_utc": "2026-12-21T23:00:00+00:00",
+   "last_reading_utc": "2026-12-21T23:00:00+00:00"
   },
   {
    "slug": "ashok_vihar_dpcc",
    "status": "reporting",
-   "last_value": 365.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 223.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "aya_nagar_imd",
    "status": "reporting",
-   "last_value": 294.8,
-   "last_value_utc": "2026-12-21T16:45:00+00:00",
-   "last_reading_utc": "2026-12-21T16:45:00+00:00"
+   "last_value": 218.1,
+   "last_value_utc": "2026-12-21T22:45:00+00:00",
+   "last_reading_utc": "2026-12-21T22:45:00+00:00"
   },
   {
    "slug": "bawana_dpcc",
    "status": "reporting",
-   "last_value": 333.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 360.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "burari_crossing_imd",
    "status": "reporting",
-   "last_value": 232.9,
-   "last_value_utc": "2026-12-21T16:45:00+00:00",
-   "last_reading_utc": "2026-12-21T16:45:00+00:00"
+   "last_value": 178.8,
+   "last_value_utc": "2026-12-21T22:45:00+00:00",
+   "last_reading_utc": "2026-12-21T22:45:00+00:00"
   },
   {
    "slug": "crri_mathura_road_imd",
    "status": "reporting",
-   "last_value": 265.2,
-   "last_value_utc": "2026-12-21T16:45:00+00:00",
-   "last_reading_utc": "2026-12-21T16:45:00+00:00"
+   "last_value": 178.1,
+   "last_value_utc": "2026-12-21T22:45:00+00:00",
+   "last_reading_utc": "2026-12-21T22:45:00+00:00"
   },
   {
    "slug": "dr_karni_singh_shooting_range_dpcc",
    "status": "reporting",
-   "last_value": 342.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 230.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "dtu_cpcb",
    "status": "reporting",
-   "last_value": 219.0,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "last_value": 126.1,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "dwarka_sector_8_dpcc",
    "status": "reporting",
-   "last_value": 240.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 288.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "igi_airport_t3_imd",
    "status": "reporting",
-   "last_value": 153.1,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "last_value": 127.9,
+   "last_value_utc": "2026-12-21T23:00:00+00:00",
+   "last_reading_utc": "2026-12-21T23:00:00+00:00"
   },
   {
    "slug": "ihbas_dilshad_garden_cpcb",
    "status": "reporting",
-   "last_value": 142.7,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "last_value": 151.8,
+   "last_value_utc": "2026-12-21T23:00:00+00:00",
+   "last_reading_utc": "2026-12-21T23:00:00+00:00"
   },
   {
    "slug": "ito_cpcb",
-   "status": "reporting",
-   "last_value": 277.6,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "status": "analyser_dark",
+   "last_value": 313.7,
+   "last_value_utc": "2026-12-21T19:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:00:00+00:00"
   },
   {
    "slug": "jahangirpuri_dpcc",
-   "status": "delayed",
+   "status": "silent",
    "last_value": 445.0,
    "last_value_utc": "2026-12-21T15:15:00+00:00",
    "last_reading_utc": "2026-12-21T16:00:00+00:00"
@@ -3110,163 +3110,163 @@
   {
    "slug": "jawaharlal_nehru_stadium_dpcc",
    "status": "reporting",
-   "last_value": 299.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 266.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "lodhi_road_imd",
    "status": "reporting",
-   "last_value": 99.8,
-   "last_value_utc": "2026-12-21T17:00:00+00:00",
-   "last_reading_utc": "2026-12-21T17:00:00+00:00"
+   "last_value": 116.4,
+   "last_value_utc": "2026-12-21T23:00:00+00:00",
+   "last_reading_utc": "2026-12-21T23:00:00+00:00"
   },
   {
    "slug": "major_dhyan_chand_national_stadium_dpcc",
    "status": "reporting",
-   "last_value": 254.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 250.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "mandir_marg_dpcc",
    "status": "reporting",
-   "last_value": 204.0,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 197.0,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "mundka_dpcc",
    "status": "reporting",
-   "last_value": 343.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 296.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "najafgarh_dpcc",
    "status": "reporting",
-   "last_value": 211.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 162.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "narela_dpcc",
    "status": "reporting",
-   "last_value": 464.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 320.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "nehru_nagar_dpcc",
    "status": "reporting",
-   "last_value": 373.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 244.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "north_campus_du_imd",
    "status": "reporting",
-   "last_value": 278.7,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 178.4,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "nsit_dwarka_cpcb",
-   "status": "delayed",
-   "last_value": 73.1,
-   "last_value_utc": "2026-12-21T13:15:00+00:00",
-   "last_reading_utc": "2026-12-21T13:15:00+00:00"
+   "status": "reporting",
+   "last_value": 71.2,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "okhla_phase_2_dpcc",
    "status": "reporting",
-   "last_value": 438.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 287.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "patparganj_dpcc",
    "status": "reporting",
-   "last_value": 310.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 199.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "punjabi_bagh_dpcc",
    "status": "set_aside",
    "last_value": 102.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "pusa_dpcc",
    "status": "reporting",
-   "last_value": 219.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 200.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "pusa_imd",
    "status": "reporting",
-   "last_value": 188.7,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 185.5,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "r_k_puram_dpcc",
    "status": "reporting",
-   "last_value": 483.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 252.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "rohini_dpcc",
    "status": "reporting",
-   "last_value": 295.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 227.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "shadipur_cpcb",
    "status": "reporting",
-   "last_value": 75.2,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 64.2,
+   "last_value_utc": "2026-12-21T23:15:00+00:00",
+   "last_reading_utc": "2026-12-21T23:15:00+00:00"
   },
   {
    "slug": "sirifort_cpcb",
    "status": "reporting",
-   "last_value": 338.2,
-   "last_value_utc": "2026-12-21T17:15:00+00:00",
-   "last_reading_utc": "2026-12-21T17:15:00+00:00"
+   "last_value": 285.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "sonia_vihar_dpcc",
    "status": "reporting",
-   "last_value": 359.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 265.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "sri_aurobindo_marg_dpcc",
    "status": "reporting",
-   "last_value": 227.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 243.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   },
   {
    "slug": "vivek_vihar_dpcc",
-   "status": "reporting",
+   "status": "delayed",
    "last_value": 372.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value_utc": "2026-12-21T18:00:00+00:00",
+   "last_reading_utc": "2026-12-21T18:00:00+00:00"
   },
   {
    "slug": "wazirpur_dpcc",
    "status": "reporting",
-   "last_value": 324.0,
-   "last_value_utc": "2026-12-21T17:30:00+00:00",
-   "last_reading_utc": "2026-12-21T17:30:00+00:00"
+   "last_value": 206.0,
+   "last_value_utc": "2026-12-21T23:30:00+00:00",
+   "last_reading_utc": "2026-12-21T23:30:00+00:00"
   }
  ]
 }
