@@ -4,9 +4,10 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from delhi_pm25.config import PipelineConfig
+from delhi_pm25.config import PipelineConfig, load_config
 from delhi_pm25.features import FeatureError, calendar_features, city_features, horizon_view, station_history
 from delhi_pm25.guards import InputsOutOfDate
+from delhi_pm25.paths import PIPELINE_TOML
 from delhi_pm25.raw_cpcb import POLLUTANTS
 from delhi_pm25.weather import SOURCES, weather_features
 
@@ -109,6 +110,24 @@ def test_stubble_season_includes_both_end_days(config: PipelineConfig, day: str,
 def test_a_year_without_a_diwali_date_stops_with_a_clear_message(config: PipelineConfig) -> None:
     with pytest.raises(FeatureError, match="Diwali"):
         calendar_features(target_hours("2027-06-01 06:30"), config.features)
+
+
+def test_live_calendar_covers_the_2027_year_boundary() -> None:
+    # The last hour of 2026 and first hour of 2027 in Delhi time.
+    config = load_config(PIPELINE_TOML)
+    calendar = calendar_features(target_hours("2026-12-31 18:30", "2026-12-31 19:30"), config.features)
+    assert calendar["target_in_diwali_window"].tolist() == [0, 0]
+
+
+@pytest.mark.parametrize(
+    ("end_utc", "inside"),
+    [("2027-10-29 12:30", 0), ("2027-10-29 13:30", 1),
+     ("2027-10-30 06:30", 1), ("2027-10-30 07:30", 0)],
+)
+def test_live_calendar_uses_the_2027_diwali_window(end_utc: str, inside: int) -> None:
+    config = load_config(PIPELINE_TOML)
+    calendar = calendar_features(target_hours(end_utc), config.features)
+    assert calendar["target_in_diwali_window"].tolist() == [inside]
 
 
 def test_hour_of_day_is_a_point_on_a_circle(config: PipelineConfig) -> None:

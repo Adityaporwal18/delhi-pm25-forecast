@@ -71,8 +71,8 @@ other_pollutants = ["pm10", "no2", "co"]
 
 [features.diwali]
 # Option (a): the target hour starts between 18:00 on Diwali and 12:00 the next day (Delhi).
-# 2023-2024 are training, 2025 is the only test event (n = 1), 2026 is for live forecasts.
-dates = [2023-11-12, 2024-10-31, 2025-10-20, 2026-11-08]
+# 2023-2024 are training, 2025 is the only test event (n = 1), 2026-2027 are for live forecasts.
+dates = [2023-11-12, 2024-10-31, 2025-10-20, 2026-11-08, 2027-10-29]
 start_hour_ist = 18
 hours = 18
 
